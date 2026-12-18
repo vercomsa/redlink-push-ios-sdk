@@ -63,12 +63,21 @@ Tapping a notification or one of its actions is reported separately by the SDK i
 If a report can't be sent (no network, timeout, server error), the SDK stores it and sends it again: from the extension on the next push, from the app on launch, on return to the foreground and on entering the background. Each report keeps the time of the original event. A report is dropped after 10 failed attempts or after 7 days.
 
 ### 2. Import Redlink into your project
-Redlink can be imported by using CocoaPods. If you are not familiar with CocoaPods please check [official guide](http://guides.cocoapods.org/using/getting-started.html).
+Redlink can be added with Swift Package Manager or CocoaPods. In both cases add it to the app target and to the Notification Service Extension target.
 
-Use the following code in your Podfile. Remember that Redlink Pod must be also added to NotificationServiceExtension target.
+#### Swift Package Manager
+In Xcode choose `File` -> `Add Package Dependencies...`, enter `https://github.com/vercomsa/redlink-push-ios-sdk.git`, pick the version and add the `Redlink` library to both targets. In `Package.swift`:
+```swift
+.package(url: "https://github.com/vercomsa/redlink-push-ios-sdk.git", from: "1.2.0")
+```
+
+#### CocoaPods
+CocoaPods Trunk became read-only on December 2nd 2026, so it ends at Redlink 1.1.22. Version 1.2.0 and later are installed from this repository's git tag. If you are not familiar with CocoaPods please check [official guide](http://guides.cocoapods.org/using/getting-started.html).
+
+Use the following code in your Podfile.
 ```ruby
 def shared_pods
-  pod 'Redlink', '~> 1.0'
+  pod 'Redlink', :git => 'https://github.com/vercomsa/redlink-push-ios-sdk.git', :tag => '1.2.0'
 end
 
 target 'project_name' do
