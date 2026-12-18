@@ -504,7 +504,8 @@ SWIFT_CLASS("_TtC7Redlink11RedlinkPush")
 @property (nonatomic, weak) id <RedlinkPushDelegate> _Nullable delegate;
 /// Current redlink push options.
 @property (nonatomic, strong) RedlinkPushOptions * _Nonnull options;
-- (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
+- (nonnull instancetype)init SWIFT_UNAVAILABLE;
++ (nonnull instancetype)new SWIFT_DEPRECATED_MSG("-init is unavailable");
 @end
 
 @interface RedlinkPush (SWIFT_EXTENSION(Redlink))
@@ -550,28 +551,32 @@ SWIFT_CLASS("_TtC7Redlink11RedlinkPush")
 /// \param response The user’s response to the notification
 ///
 - (void)didReceiveNotificationResponseWithResponse:(UNNotificationResponse * _Nonnull)response;
-/// Reports that a push notification was delivered, from within your own <code>UNNotificationServiceExtension</code>.
+/// Reports that a push notification was delivered and displayed, from within your own <code>UNNotificationServiceExtension</code>.
 /// Forward the request received in your extension’s <code>didReceive(_:withContentHandler:)</code> here when you use a
 /// custom Notification Service Extension instead of subclassing <code>RedlinkNotificationServiceExtension</code>. This
-/// only reports the delivery status - it does not modify the notification content, so you keep full control
+/// only reports the push statuses - it does not modify the notification content, so you keep full control
 /// over your own <code>contentHandler</code>.
+/// Reports <code>received</code> for every push, and <code>displayed</code> when the app’s notification settings allow the notification
+/// to be shown (banner, Notification Center or Lock Screen). Reports that fail (e.g. no network) are stored and
+/// sent again on the next push.
 /// requires:
 /// The extension target must link the Redlink framework and include <code>RedlinkConfig.plist</code> in its bundle.
 /// \param request The notification request received by your service extension.
 ///
-/// \param completion Called once the delivery report finishes (on success or failure). Invoke your own
-/// <code>contentHandler</code> from here to make sure the report is sent before the extension is suspended.
+/// \param completion Called once all the reports finish (on success or failure). Invoke your own
+/// <code>contentHandler</code> from here to make sure the reports are sent before the extension is suspended.
 ///
 - (void)didReceiveNotificationServiceRequest:(UNNotificationRequest * _Nonnull)request completion:(void (^ _Nullable)(void))completion;
-/// Reports that a push notification was delivered.
+/// Reports that a push notification was delivered and displayed.
 /// Use this when you handle push delivery outside of <code>RedlinkNotificationServiceExtension</code> and only have the
-/// raw notification payload. Reports the delivery (<code>received</code>) status for the given push.
+/// raw notification payload. Reports the <code>received</code> status, and the <code>displayed</code> status when the app’s notification
+/// settings allow the notification to be shown. Also retries reports that failed earlier.
 /// requires:
 /// When called from a Notification Service Extension, the extension target must link the Redlink
 /// framework and include <code>RedlinkConfig.plist</code> in its bundle.
 /// \param userInfo The notification payload dictionary.
 ///
-/// \param completion Called once the delivery report finishes (on success or failure).
+/// \param completion Called once all the reports finish (on success or failure).
 ///
 - (void)reportPushDeliveredWithUserInfo:(NSDictionary * _Nonnull)userInfo completion:(void (^ _Nullable)(void))completion;
 @end

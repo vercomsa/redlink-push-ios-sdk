@@ -219,10 +219,9 @@ extension RedlinkInAppInteraction {
   @objc override dynamic public init()
   @objc deinit
 }
-@_inheritsConvenienceInitializers @objc public class RedlinkPush : ObjectiveC.NSObject {
+@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc public class RedlinkPush : ObjectiveC.NSObject {
   @objc weak public var delegate: (any RedlinkPushDelegate)?
   @objc public var options: RedlinkPushOptions
-  @objc override dynamic public init()
   @objc deinit
 }
 extension RedlinkPush {

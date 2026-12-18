@@ -3,6 +3,19 @@
 All notable changes to this project are documented in this file.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.2.0] - 2026-12-18
+
+### Added
+- New `displayed` push status, reported from the Notification Service Extension together with `received` when the app's notification settings allow the notification to be shown (including provisional delivery). Applies to both the `RedlinkNotificationServiceExtension` subclass and `didReceiveNotificationServiceRequest(_:completion:)` / `reportPushDelivered(userInfo:completion:)`.
+
+### Changed
+- Push status reports are stored before sending and retried when they fail with a network error, timeout, HTTP 408, 429 or 5xx. Pending reports are sent from the extension on the next push and from the app on launch, foreground and background. Each report keeps its original event time and is dropped after 10 attempts or 7 days.
+- The Notification Service Extension waits for status reports with a 5-second request timeout before handing the notification to the system.
+- The Swift Package Manager framework is now built with a minimum deployment target of iOS 14.0, matching `Package.swift` and the CocoaPods distribution.
+
+### Fixed
+- In-app and web view presentation now uses the key window of the foreground scene, so it works in scene-based apps.
+
 ## [1.1.22] - 2026-09-22
 
 ### Fixed

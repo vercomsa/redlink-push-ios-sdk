@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:33dda709-1210-469a-860f-f0753f5f06b5",
+  "serialNumber": "urn:uuid:08f4761e-961f-4f39-9c62-d7a04a14e201",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-10-27T09:56:47Z",
+    "timestamp": "2026-12-18T17:56:30Z",
     "lifecycles": [
       {
         "phase": "build"
@@ -42,7 +42,7 @@
     },
     "component": {
       "type": "library",
-      "bom-ref": "pkg:cocoapods/Redlink@1.1.22",
+      "bom-ref": "pkg:cocoapods/Redlink@1.2.0",
       "supplier": {
         "name": "Vercom S.A.",
         "url": [
@@ -50,7 +50,7 @@
         ]
       },
       "name": "Redlink",
-      "version": "1.1.22",
+      "version": "1.2.0",
       "description": "RedLink iOS push notification SDK (binary xcframework, CocoaPods and Swift Package Manager)",
       "licenses": [
         {
@@ -60,7 +60,7 @@
         }
       ],
       "copyright": "Copyright 2019 - present Redlink. All rights reserved.",
-      "purl": "pkg:cocoapods/Redlink@1.1.22",
+      "purl": "pkg:cocoapods/Redlink@1.2.0",
       "externalReferences": [
         {
           "type": "vcs",
@@ -76,65 +76,65 @@
         },
         {
           "type": "release-notes",
-          "url": "https://github.com/vercomsa/redlink-push-ios-sdk/blob/1.1.22/CHANGELOG.md"
+          "url": "https://github.com/vercomsa/redlink-push-ios-sdk/blob/1.2.0/CHANGELOG.md"
         },
         {
           "type": "distribution",
-          "url": "https://github.com/vercomsa/redlink-push-ios-sdk/blob/1.1.22/Framework/Redlink.xcframework/ios-arm64_x86_64-simulator/Redlink.framework/Redlink",
+          "url": "https://github.com/vercomsa/redlink-push-ios-sdk/blob/1.2.0/Framework/Redlink.xcframework/ios-arm64_x86_64-simulator/Redlink.framework/Redlink",
           "comment": "Framework/Redlink.xcframework/ios-arm64_x86_64-simulator/Redlink.framework/Redlink",
           "hashes": [
             {
               "alg": "SHA-256",
-              "content": "18051df4dd2a9607e228e14dfd02cf8065e49f0042a02ed62268dc2c47b0b284"
+              "content": "a852ba079e097d2ad9fd43f2e390d555eb550b363f9c3e05d930b4fe0c6dae79"
             },
             {
               "alg": "SHA-512",
-              "content": "4fa52784852ed6e57b7cd113ff8a4bb331347ac648608283462781815184ae7f21dcea4be725df8e4df4d118e6e2d7a86ec1529052c6818aa21f8d6b63197746"
+              "content": "f3ca37ab87643abd93f301a56402301970e8305e8c3400cc5af68f5933fbfcbb8770f66830128a770a6f140e42dd34fa36dbc7c0f07ba2070f681d42301dfb5a"
             }
           ]
         },
         {
           "type": "distribution",
-          "url": "https://github.com/vercomsa/redlink-push-ios-sdk/blob/1.1.22/Framework/Redlink.xcframework/ios-arm64/Redlink.framework/Redlink",
+          "url": "https://github.com/vercomsa/redlink-push-ios-sdk/blob/1.2.0/Framework/Redlink.xcframework/ios-arm64/Redlink.framework/Redlink",
           "comment": "Framework/Redlink.xcframework/ios-arm64/Redlink.framework/Redlink",
           "hashes": [
             {
               "alg": "SHA-256",
-              "content": "3574487afc37a419dfc5f80fee0c47065a65c2cbcdf045bcd1f228dd164a78ad"
+              "content": "74538485d93f7112af8b8f721b53697f65cb493208b060b32e0699bb22022ac1"
             },
             {
               "alg": "SHA-512",
-              "content": "e3565497606d6ba507e0c312433cce135e245c7330e6971b5c495be81fc1f3990eb12dbd19561be35a7fd229742d4810cde8807648d3fe3e310cd46704a0d3de"
+              "content": "63fd7a67ced485e24ee4ac8eb1d5f5684061fba1b7786a1353b282a61187cefc3a2c67b7893ccaa73e7d4d9e823ee2d564b6c1f4ac1bb4dc86cfcbb1f7dda7c0"
             }
           ]
         },
         {
           "type": "distribution",
-          "url": "https://github.com/vercomsa/redlink-push-ios-sdk/blob/1.1.22/Framework/SPM/Redlink.xcframework/ios-arm64_x86_64-simulator/Redlink.framework/Redlink",
+          "url": "https://github.com/vercomsa/redlink-push-ios-sdk/blob/1.2.0/Framework/SPM/Redlink.xcframework/ios-arm64_x86_64-simulator/Redlink.framework/Redlink",
           "comment": "Framework/SPM/Redlink.xcframework/ios-arm64_x86_64-simulator/Redlink.framework/Redlink",
           "hashes": [
             {
               "alg": "SHA-256",
-              "content": "b1986de087650a8622874fc8b212faec6f76239892d75e014f34268363feed55"
+              "content": "46bb474dd4cde2bbc25cdcbbbfec0a5335228357f3853355be91818673075e51"
             },
             {
               "alg": "SHA-512",
-              "content": "8b7e86b1fa7c7d6f72025cfd96d61941a728bea6aa4282d26199fe75d17e5c01db3e3624704347047e8cb54239c052802f05196d76d6c5857b925be0c8698e76"
+              "content": "1281e5deb42247d3f2304660cb3dfb7f8befb183220e6373b08a83af190bb064d10ff8423fdb055b156ac81ef9d5987a62746ef22270d189ddde9366802599df"
             }
           ]
         },
         {
           "type": "distribution",
-          "url": "https://github.com/vercomsa/redlink-push-ios-sdk/blob/1.1.22/Framework/SPM/Redlink.xcframework/ios-arm64/Redlink.framework/Redlink",
+          "url": "https://github.com/vercomsa/redlink-push-ios-sdk/blob/1.2.0/Framework/SPM/Redlink.xcframework/ios-arm64/Redlink.framework/Redlink",
           "comment": "Framework/SPM/Redlink.xcframework/ios-arm64/Redlink.framework/Redlink",
           "hashes": [
             {
               "alg": "SHA-256",
-              "content": "8dae31ad6e19fd7b8fe64686f9e76db4a092c7b4226c56a0c4dd48cde663ac8e"
+              "content": "2e5040b20acc1d21443628bc9f6a9580d6ede50495c962578ea3bb74012bd220"
             },
             {
               "alg": "SHA-512",
-              "content": "ce9aa1c7cd6288f11489a7929a81f98fda0b591c6b87d49e60b056e17d5281cf8279f52e38af2a3f578626df8ad77c13e5a3e7ae6d7fcded0abdc9cb3c13e69f"
+              "content": "58f3bbf6e8b080f0ff4cba953a2ace2988fe518fd5597e794417f67dc1b025aceccbeb07bcfcadc60334cbd431b6296dc34ae2ac4e21900ac4b454f9b2b19b69"
             }
           ]
         }
@@ -182,7 +182,7 @@
   ],
   "dependencies": [
     {
-      "ref": "pkg:cocoapods/Redlink@1.1.22",
+      "ref": "pkg:cocoapods/Redlink@1.2.0",
       "dependsOn": [
         "pkg:cocoapods/SQLite.swift@0.15.3"
       ]

@@ -4,7 +4,7 @@ This repository is maintained by Vercom S.A. as part of the RedLink push
 notification platform. We take the security of our SDKs seriously and
 appreciate reports from the community and security researchers.
 
-_Last updated: 2026-10-27. Reports accepted in English and Polish._
+_Last updated: 2026-12-18. Reports accepted in English and Polish._
 
 ## Scope
 
@@ -32,8 +32,8 @@ _Last updated: 2026-10-27. Reports accepted in English and Polish._
 
 | Version        | Supported          |
 | -------------- | ------------------ |
-| 1.1.22 (latest) | :white_check_mark: |
-| < 1.1.22        | :x:                |
+| 1.2.0 (latest) | :white_check_mark: |
+| < 1.2.0        | :x:                |
 
 > A formal support-period determination under Article 13(8) of Regulation
 > (EU) 2024/2847 (the EU Cyber Resilience Act) is in progress. Until it is

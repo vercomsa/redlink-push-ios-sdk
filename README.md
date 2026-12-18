@@ -49,13 +49,26 @@ class project_nameNotificationServiceExtension: UNNotificationServiceExtension {
 ```
 The extension target must link the Redlink framework. Since 1.1.22 the SDK reads `RedlinkConfig.plist` from the containing app when the extension does not bundle its own copy. If you only have the raw payload, use `Redlink.push.reportPushDelivered(userInfo:)` instead.
 
+#### Reported push statuses
+
+Both the `RedlinkNotificationServiceExtension` subclass and the methods above report two statuses for every push:
+
+- `received`: the push reached the device.
+- `displayed`: the app's notification settings allow the notification to be shown, meaning notifications are allowed (including provisional delivery) and at least one of banners, Notification Center or Lock Screen is enabled. iOS doesn't report when a notification is actually drawn on screen, so this is the closest available signal.
+
+If notifications are turned off for the app entirely, iOS doesn't run the extension, so neither status is reported.
+
+Tapping a notification or one of its actions is reported separately by the SDK in the app.
+
+If a report can't be sent (no network, timeout, server error), the SDK stores it and sends it again: from the extension on the next push, from the app on launch, on return to the foreground and on entering the background. Each report keeps the time of the original event. A report is dropped after 10 failed attempts or after 7 days.
+
 ### 2. Import Redlink into your project
 Redlink can be imported by using CocoaPods. If you are not familiar with CocoaPods please check [official guide](http://guides.cocoapods.org/using/getting-started.html).
 
 Use the following code in your Podfile. Remember that Redlink Pod must be also added to NotificationServiceExtension target.
 ```ruby
 def shared_pods
-  pod 'Redlink', ~> '1.0'
+  pod 'Redlink', '~> 1.0'
 end
 
 target 'project_name' do
@@ -65,7 +78,17 @@ end
 target 'project_nameNotificationServiceExtension' do
    shared_pods
 end
+
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      config.build_settings['BUILD_LIBRARY_FOR_DISTRIBUTION'] = 'YES'
+    end
+  end
+end
 ```
+The `post_install` block is required: Redlink is a prebuilt binary that links against the `SQLite.swift` pod, so `SQLite.swift` must be built with library evolution enabled. Without it the app fails to launch with a `Symbol not found` error from `dyld`.
+
 Run `pod install` in command line.
 
 ### 3. Configure Xcode project
@@ -291,7 +314,7 @@ Each action has one of the four action types:
 
 `BROWSER` - opens the Safari browser
 
-`WEBVIEW` - opens the `RedlinkWebViewController`, by default it uses the current visible controller from `UIApplication.shared.keyWindow` to perform presentation 
+`WEBVIEW` - opens the `RedlinkWebViewController`, by default it uses the current visible controller of the foreground scene's key window to perform presentation
 
 `DEEPLINK` - performs `UIApplication.shared.open` with given URL. 
 

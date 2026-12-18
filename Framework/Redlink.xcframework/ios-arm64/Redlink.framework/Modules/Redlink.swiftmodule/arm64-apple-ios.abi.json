@@ -5008,32 +5008,6 @@
             ]
           },
           {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "RedlinkPush",
-                "printedName": "Redlink.RedlinkPush",
-                "usr": "c:@M@Redlink@objc(cs)RedlinkPush"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "c:@M@Redlink@objc(cs)RedlinkPush(im)init",
-            "mangledName": "$s7Redlink0A4PushCACycfc",
-            "moduleName": "Redlink",
-            "overriding": true,
-            "implicit": true,
-            "objc_name": "init",
-            "declAttributes": [
-              "Dynamic",
-              "ObjC",
-              "Override"
-            ],
-            "init_kind": "Designated"
-          },
-          {
             "kind": "Function",
             "name": "registerForPushNotifications",
             "printedName": "registerForPushNotifications(with:)",
@@ -5403,6 +5377,7 @@
           "ObjC"
         ],
         "superclassUsr": "c:objc(cs)NSObject",
+        "hasMissingDesignatedInitializers": true,
         "inheritsConvenienceInitializers": true,
         "superclassNames": [
           "ObjectiveC.NSObject"
@@ -5911,6 +5886,73 @@
         "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Redlink",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Redlink",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "Redlink",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Redlink",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SQLite",
+        "printedName": "SQLite",
+        "declKind": "Import",
+        "moduleName": "Redlink"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Redlink",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UserNotifications",
+        "printedName": "UserNotifications",
+        "declKind": "Import",
+        "moduleName": "Redlink",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
         "declKind": "Import",
         "moduleName": "Redlink",
         "declAttributes": [
@@ -8932,169 +8974,211 @@
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
+      "kind": "IntegerLiteral",
+      "offset": 415,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
+      "kind": "IntegerLiteral",
+      "offset": 460,
+      "length": 1,
+      "value": "7"
+    },
+    {
+      "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
+      "kind": "IntegerLiteral",
+      "offset": 464,
+      "length": 2,
+      "value": "24"
+    },
+    {
+      "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
+      "kind": "IntegerLiteral",
+      "offset": 469,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
+      "kind": "IntegerLiteral",
+      "offset": 474,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
+      "kind": "IntegerLiteral",
+      "offset": 516,
+      "length": 3,
+      "value": "500"
+    },
+    {
+      "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
+      "kind": "IntegerLiteral",
+      "offset": 566,
+      "length": 2,
+      "value": "20"
+    },
+    {
+      "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 420,
+      "offset": 648,
       "length": 5,
       "value": "\"IOS\""
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 533,
+      "offset": 761,
       "length": 37,
       "value": "\"AShIxRSOf5G015lYhPIXGfcgmSkVgrrwddK\""
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1253,
+      "offset": 1481,
       "length": 29,
       "value": "\"https:\/\/push.redlink.pl\/v1\/\""
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1331,
+      "offset": 1559,
       "length": 28,
       "value": "\"https:\/\/api.redlink.pl\/v1\/\""
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
-      "kind": "FloatLiteral",
-      "offset": 1405,
-      "length": 4,
-      "value": "10.0"
-    },
-    {
-      "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 1596,
+      "offset": 2041,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1896,
+      "offset": 2341,
       "length": 13,
       "value": "\"phone_model\""
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1927,
+      "offset": 2372,
       "length": 16,
       "value": "\"system_version\""
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1958,
+      "offset": 2403,
       "length": 13,
       "value": "\"system_name\""
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1984,
+      "offset": 2429,
       "length": 11,
       "value": "\"vendor_id\""
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 2008,
+      "offset": 2453,
       "length": 10,
       "value": "\"language\""
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
       "kind": "BooleanLiteral",
-      "offset": 2566,
+      "offset": 3011,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 2638,
+      "offset": 3083,
       "length": 7,
       "value": "\"AppId\""
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 2673,
+      "offset": 3118,
       "length": 7,
       "value": "\"Token\""
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 2709,
+      "offset": 3154,
       "length": 8,
       "value": "\"Secret\""
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 2751,
+      "offset": 3196,
       "length": 13,
       "value": "\"EventsToken\""
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 2842,
+      "offset": 3287,
       "length": 2,
       "value": "64"
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 2896,
+      "offset": 3341,
       "length": 2,
       "value": "64"
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 2945,
+      "offset": 3390,
       "length": 2,
       "value": "64"
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 2993,
+      "offset": 3438,
       "length": 2,
       "value": "64"
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 3044,
+      "offset": 3489,
       "length": 2,
       "value": "64"
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 3090,
+      "offset": 3535,
       "length": 2,
       "value": "64"
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
       "kind": "IntegerLiteral",
-      "offset": 3135,
+      "offset": 3580,
       "length": 2,
       "value": "64"
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 3180,
+      "offset": 3625,
       "length": 96,
       "value": "\"^[_A-Za-z0-9-+]+(\\.[_A-Za-z0-9-+]+)*@[A-Za-z0-9-]+(\\.[A-Za-z0-9-]+)*(\\.[A-Za-z‌​]{2,})$\""
     },
@@ -9331,36 +9415,43 @@
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Models\/RedlinkNotificationStatus.swift",
+      "kind": "IntegerLiteral",
+      "offset": 349,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Models\/RedlinkNotificationStatus.swift",
       "kind": "StringLiteral",
-      "offset": 396,
+      "offset": 423,
       "length": 27,
       "value": "\"NOTIFICATION_CLICK_ACTION\""
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Models\/RedlinkNotificationStatus.swift",
       "kind": "StringLiteral",
-      "offset": 445,
+      "offset": 472,
       "length": 27,
       "value": "\"NOTIFICATION_SWIPE_ACTION\""
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Models\/RedlinkNotificationStatus.swift",
       "kind": "StringLiteral",
-      "offset": 496,
+      "offset": 523,
       "length": 23,
       "value": "\"DIALOG_DISMISS_ACTION\""
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Models\/RedlinkNotificationStatus.swift",
       "kind": "StringLiteral",
-      "offset": 1180,
+      "offset": 1207,
       "length": 17,
       "value": "\"registration_id\""
     },
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Models\/RedlinkNotificationStatus.swift",
       "kind": "StringLiteral",
-      "offset": 1212,
+      "offset": 1239,
       "length": 13,
       "value": "\"occurred_at\""
     },
@@ -9395,7 +9486,7 @@
     {
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Push\/RedlinkPush.swift",
       "kind": "BooleanLiteral",
-      "offset": 2556,
+      "offset": 3312,
       "length": 5,
       "value": "false"
     },
@@ -9571,6 +9662,97 @@
       "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Common\/RedlinkWebViewController.swift",
       "kind": "Array",
       "offset": 1012,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Models\/RedlinkPendingPushReport.swift",
+      "kind": "StringLiteral",
+      "offset": 618,
+      "length": 8,
+      "value": "\"uuidId\""
+    },
+    {
+      "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Models\/RedlinkPendingPushReport.swift",
+      "kind": "StringLiteral",
+      "offset": 688,
+      "length": 8,
+      "value": "\"pushId\""
+    },
+    {
+      "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Models\/RedlinkPendingPushReport.swift",
+      "kind": "StringLiteral",
+      "offset": 755,
+      "length": 8,
+      "value": "\"status\""
+    },
+    {
+      "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Models\/RedlinkPendingPushReport.swift",
+      "kind": "StringLiteral",
+      "offset": 823,
+      "length": 6,
+      "value": "\"type\""
+    },
+    {
+      "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Models\/RedlinkPendingPushReport.swift",
+      "kind": "StringLiteral",
+      "offset": 896,
+      "length": 13,
+      "value": "\"deviceToken\""
+    },
+    {
+      "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Models\/RedlinkPendingPushReport.swift",
+      "kind": "StringLiteral",
+      "offset": 972,
+      "length": 12,
+      "value": "\"occurredAt\""
+    },
+    {
+      "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Models\/RedlinkPendingPushReport.swift",
+      "kind": "StringLiteral",
+      "offset": 1048,
+      "length": 9,
+      "value": "\"details\""
+    },
+    {
+      "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Models\/RedlinkPendingPushReport.swift",
+      "kind": "StringLiteral",
+      "offset": 1122,
+      "length": 10,
+      "value": "\"actionId\""
+    },
+    {
+      "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Models\/RedlinkPendingPushReport.swift",
+      "kind": "StringLiteral",
+      "offset": 1193,
+      "length": 10,
+      "value": "\"attempts\""
+    },
+    {
+      "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Models\/RedlinkPendingPushReport.swift",
+      "kind": "StringLiteral",
+      "offset": 1274,
+      "length": 11,
+      "value": "\"createdAt\""
+    },
+    {
+      "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Push\/StatusReporter\/RedlinkPushReportQueue.swift",
+      "kind": "StringLiteral",
+      "offset": 1947,
+      "length": 49,
+      "value": "\"pl.redlink.redlinkPushReportQueue.databaseQueue\""
+    },
+    {
+      "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Push\/StatusReporter\/RedlinkPushReportQueue.swift",
+      "kind": "Array",
+      "offset": 2150,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/michalbanaszynski\/Documents\/REPO\/redlink-ios\/Redlink\/Redlink\/Push\/StatusReporter\/RedlinkPushReportRetryScheduler.swift",
+      "kind": "Array",
+      "offset": 552,
       "length": 2,
       "value": "[]"
     },
